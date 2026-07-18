@@ -17,11 +17,11 @@
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-Product leader with **10+ years** of experience building **fintech and enterprise SaaS platforms** across payments, lending, and asset management. My work has focused on complex workflow-driven products spanning API platforms, financial data systems, and AI-enabled automation used by operational teams.
+**10+ years** in product, focused on **fintech and enterprise SaaS** — payments, lending, and asset management. I work on complex, workflow-driven systems: API platforms, financial data pipelines, and AI-enabled automation for operational teams.
 
-I have led distributed teams and built products from early-stage development to enterprise deployments across banks, fintech companies, and asset managers. Recently, I have been working with product teams on applying **AI to accelerate product development**, modernising legacy application architectures, and exploring **agentic development workflows** in personal projects.
+I've taken products from early-stage builds to enterprise deployment across banks, fintechs, and asset managers, leading distributed teams along the way. Current focus: applying **AI to product development**, modernising legacy architectures, and evaluating **agentic development workflows**.
 
 ---
 
